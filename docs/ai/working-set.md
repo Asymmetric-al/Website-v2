@@ -48,9 +48,8 @@ Agents MUST keep this file updated during a task. Use it to build the Nia query 
 - `gh pr status` reported PR #6 (`develop`) was already merged.
 - Local `main` was fast-forwarded to `origin/main` at merge commit `584e40a`.
 - Vercel project `asymmetric-al/web` was created and connected to GitHub repo `https://github.com/Asymmetric-al/web.git`.
-- Production deployment ID: `dpl_2CuuCgMAu59kAM16CDRXfZKUyLYP`.
-- Production deployment URL: `https://web-3hnafniky-asymmetric-al.vercel.app`.
 - Public alias: `https://asymmetric.al`.
+- Current production deployment should be verified with `vercel inspect`, `vercel alias ls --scope asymmetric-al`, and the public URL checks below because deployment IDs change on each `main` push.
 - Nia MCP tools are not currently exposed in this session; use direct Git/GitHub CLI and `rg`/file reads as fallback evidence.
 - No secrets, tokens, or credentials should be written to repo docs.
 
